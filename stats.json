@@ -4,9 +4,9 @@
     "globalRank": 42486,
     "topPercent": 4.88,
     "badge": "Knight",
-    "solved": 749,
+    "solved": 750,
     "easy": 234,
-    "medium": 400,
+    "medium": 401,
     "hard": 115
   },
   "codeforces": {
@@ -22,5 +22,5 @@
     "rank": 14731,
     "topPercent": 11.78
   },
-  "updated": "2026-11-29"
+  "updated": "2026-11-30"
 }
